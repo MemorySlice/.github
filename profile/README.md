@@ -44,10 +44,10 @@ The full design rationale lives in [`memslice-spec`](#).
 
 ## Getting started
 
-- **Just want to look at memory?** → start with [`MemDiver`](#) — `pip install memdiver` and load a sample.
-- **Need to capture a process?** → [`memslicer`](#) (Python) or [`memslicer-rs`](#) (Rust).
-- **Building a tool that reads `.msl`?** → [`libmsl`](#) and the spec.
-- **Implementing your own parser?** → [`memslice-spec`](#) plus [`memslice-samples`](#) for round-trip tests.
+- **Just want to look at memory?** → start with [`MemDiver`](https://github.com/MemorySlice/MemDiver) — `pip install memdiver` and load a sample.
+- **Need to capture a process?** → [`memslicer`](https://github.com/MemorySlice/memslicer) (Python) or [`memslicer-rs`](https://github.com/MemorySlice/memslicer-rs) (Rust).
+- **Building a tool that reads `.msl`?** → [`libmsl`](https://github.com/MemorySlice/libmsl) and the spec.
+- **Implementing your own parser?** → [`memslice-spec`](https://github.com/MemorySlice/memslice-spec) plus [`memslice-samples`](https://github.com/MemorySlice/memslice-samples) for round-trip tests.
 
 ---
 
